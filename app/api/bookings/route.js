@@ -1,3 +1,4 @@
+export const dynamics = 'force-dynamic';
 import { sql } from '@/lib/db';
 import { cookies } from 'next/headers';
 
