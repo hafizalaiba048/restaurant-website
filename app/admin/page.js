@@ -47,7 +47,7 @@ export default function AdminPanel() {
   // Assignment Requirement: Role Based Access - Admin Only
   const handleAdminLogin = (e) => {
     e.preventDefault();
-    if (adminName.trim() === "Laiba" && adminPass === "Laiba123") {
+    if (adminName.trim() === "Laiba" && adminPass === "Laiba@2026") {
       setIsAdminLoggedIn(true);
       localStorage.setItem("saffron_admin", JSON.stringify({ name: "Laiba", role: "admin" }));
       setLoginError("");
