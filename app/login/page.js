@@ -145,9 +145,8 @@ export default function LoginPage() {
             {message}
           </p>
         )}
-
-        <div style={{ background: "#FFF3E0", padding: 12, borderRadius: 8, marginTop: 15, fontSize: 13, color: "#555", textAlign: "center" }}>
-          <b>Role System:</b> Guest = Only View | Customer = Login + Order | Admin Laiba = <Link href="/admin" style={{ color: "#FF8C00" }}>Go to Admin Panel →</Link>
+<div style={{ background: "#FFF3E0", padding: 12, borderRadius: 8, marginTop: 15, fontSize: 13, color: "#555", textAlign: "center" }}>
+        <b>Role System:</b> Guest = Only View | Customer = Login + Order | Admin Laiba = <Link href="/admin" style={{ color: "#FF8C00" }}>Login as Admin</Link>
       </div>
     </div>
   );
